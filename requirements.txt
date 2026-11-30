@@ -1,0 +1,13 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+nba_api==1.11.4
+pandas==3.0.6
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+pyarrow==25.0.1
+jupyterlab==4.6.4
+ipykernel==7.4.0
+beautifulsoup4==4.15.0
+adjustText==1.4.0

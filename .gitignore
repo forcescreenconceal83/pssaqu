@@ -1,0 +1,14 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Data & artefacts are regenerated from code, not versioned
+data/raw/*
+data/processed/*
+!**/.gitkeep
+*.egg-info/
+/archive/
